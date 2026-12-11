@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react';
 import { Appearance } from 'react-native';
 
-function subscribe(onStoreChange: () => void) {
+function subscribe(onStoreChange) {
   const subscription = Appearance.addChangeListener(onStoreChange);
   return () => subscription.remove();
 }
